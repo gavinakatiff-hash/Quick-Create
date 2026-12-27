@@ -120,9 +120,9 @@
   }
 
   function extractBrand(prompt) {
-    const stopWords = new Set(['Make', 'Create', 'Build', 'Write', 'Generate', 'Launch', 'Promote', 'Video', 'Ad', 'A', 'An', 'The', 'My', 'Our', 'For', 'Friendly', 'Smiling', 'Warm', 'Energetic', 'Cozy']);
+    const stopWords = new Set(['Make', 'Create', 'Build', 'Write', 'Generate', 'Launch', 'Promote', 'Video', 'Ad', 'A', 'An', 'The', 'My', 'Our', 'For', 'Friendly', 'Smiling', 'Warm', 'Energetic', 'Cozy', 'Sunny']);
     const patterns = [
-      /(?:at|for|called|named|promote|promoting|introducing)\s+([A-Z][A-Za-z0-9'&.-]+(?:\s+(?:&|and)?\s*[A-Z][A-Za-z0-9'&.-]+){0,2})/,
+      /\b(?:[Pp]romote|[Pp]romoting|[Ii]ntroducing|[Cc]alled|[Nn]amed|[Aa]t|[Ff]or)\s+([A-Z][A-Za-z0-9'&.-]+(?:\s+(?:&|and)?\s*[A-Z][A-Za-z0-9'&.-]+){0,2})/,
       /["“]([A-Za-z0-9'&.\s-]{2,28})["”]/
     ];
     for (const rx of patterns) {
