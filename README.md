@@ -1,10 +1,10 @@
-# Quick Create — Free Single-Prompt English Commercial Video Ads
+# Quick Create — Custom 2D Animated Commercial Video Studio
 
-Type a single prompt about your business and generate a postable **10 sec, 30 sec, or 1 min** commercial video with **crystal-clear US English voiceover**, **prompt-matched real-people scenes**, word-highlighted captions, and subtle background music — **100% free with no API key required**.
+A 100% free, keyless, single-prompt animated commercial studio built with our own custom 2D animation & audio lip-sync engine — zero GPU quotas, zero random stock photos, unlimited renders.
 
-## How It Works
-- **Singular Prompt Input:** Describe your business, product, or offer in one sentence. Choose `9:16 Reels`, `1:1 Feed`, or `16:9 Wide`, select `10 sec`, `30 sec`, or `1 min`, and pick a US English voice (`Ava` or `Andrew`).
-- **On-Prompt English Commercial Script:** Automatically structures a natural commercial arc (3 scenes for 10s, 5 scenes for 30s, 8 scenes for 1 min) tailored directly to your prompt.
-- **Natural US English Voiceover:** Powered by Microsoft Neural TTS (`en-US-AvaNeural` / `en-US-AndrewNeural`) — crisp English speech with zero gibberish.
-- **Real-People Scenes:** Generated per scene via **FLUX.1-schnell** (with automatic **Z-Image-Turbo** and **Openverse** commercial photography fallback) animated with smooth Ken Burns camera motion and cross-dissolves.
-- **One-Click MP4 / WebM Export:** Exports the full commercial with English voiceover and ducked music ready to post on Instagram Reels, TikTok, YouTube Shorts, Facebook, LinkedIn, and X.
+## Features
+- **One Singular Prompt:** Type what you want your ad to show (including 2-person dialogues, app demos, or local business spots), choose `9:16 Reels`, `1:1 Feed`, or `16:9 Wide`, and pick `10 sec`, `30 sec`, or `1 min`.
+- **Lip-Synced Talking Characters:** Expressive 2D illustrated characters with real-time 30fps audio-amplitude mouth lip-sync, natural blinking, breathing, head movement, and hand gestures.
+- **Live Product / App Phone Mockup:** Displays your exact app or business name with animated step-by-step feature cards explaining what your product actually does.
+- **6 Custom Illustrated Settings:** Coffee Shop, Modern Office, Fitness Gym, Bakery, Outdoor Park, and Brand Studio (switchable live right beneath the video player).
+- **Clear US English Neural Voices + MP4 Export:** Powered by Microsoft Neural US English voices (`Ava`, `Andrew`, `Emma`, `Brian`) mixed with gentle commercial background music and exported directly as postable MP4/WebM video.
