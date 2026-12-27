@@ -1,20 +1,18 @@
-# Quick Create — Social Video Ad Studio
+# Quick Create — Single-Prompt AI Video Ads (BeatAPI · Muse Video 2)
 
-A lightweight, zero-dependency web app where any business can type a single prompt and immediately generate **postable HD social media video ads** with built-in background music, kinetic typography, captions, and ready-to-paste social copy.
+Type a single prompt about your business and generate a postable MP4 social media video ad with realistic people, natural speech, and synchronized audio — powered by **BeatAPI** (`api.beatapi.io`) and Meta's **Muse Video 2** (`muse-video-2`).
 
 ## Features
-- **Postable HD Social Video Export (`MP4` / `WebM` with Audio)** — Renders full HD social videos right in the browser with synthesized Web Audio background music and scene transitions:
-  - **9:16 Vertical (`1080×1920`)** — Instagram Reels, TikTok, YouTube Shorts
-  - **1:1 Square (`1080×1080`)** — Instagram Feed, Facebook, LinkedIn
-  - **16:9 Widescreen (`1920×1080`)** — YouTube, X, Website Hero
-- **5 Motion Video Styles & 4 Music Vibes** — Switch between *Kinetic Bold*, *Luxury Editorial*, *Tech Pulse*, *Warm Artisan*, and *Neon Hype*, paired with *Upbeat Pop*, *Chill Luxury*, *Tech Pulse*, *Warm Indie*, or *Silent* (for adding trending in-app audio).
-- **Interactive Scene Timeline & Live Editor** — Jump to any scene beat (*Hook*, *Problem*, *Solution*, *5-Star Proof*, *Offer & CTA*) to customize on-screen headlines, captions, brand colors, CTA, and multi-photo Ken Burns backgrounds + logo.
-- **3 A/B Video Concepts & Social Captions** — Every prompt produces 3 creative angles plus ready-to-post captions, hashtags, targeting advice, and downloadable cover PNGs.
-- **Instant Mode + Optional Live AI** — Works immediately with zero API keys, or optionally connect **Google Gemini**, **OpenAI** (with DALL-E 3 visuals), or **Vercel AI Gateway**.
+- **One Singular Prompt** — No multi-field forms. Describe your business ad in one sentence, pick aspect ratio (`9:16 Reels/TikTok`, `1:1 Feed`, `16:9 Wide`) and length (`8s`, `10s`, `15s`), and click **Generate Video**.
+- **Real People + Synchronized Audio (`muse-video-2`)** — Automatically directs authentic live-action commercials featuring expressive people, natural lighting, spoken dialogue, and ambient sound at 720p MP4.
+- **Ready to Post Anywhere** — Instant MP4 download (proxied through `/api/quick-create` so it saves directly as `.mp4`) plus a ready-to-paste social caption and hashtags.
+- **Secure Vercel Backend** — Uses `/api/quick-create` (`api/quick-create.mjs`) so `BEATAPI_API_KEY` stays safely on the server, with optional browser-only BeatAPI key entry as a fallback.
 
-## Run Locally
-Double-click `index.html` directly in your browser, or run:
+## Setup on Vercel
+Add your BeatAPI key as an environment variable in your Vercel project:
 
 ```bash
-python3 -m http.server 8080
+vercel env add BEATAPI_API_KEY
 ```
+
+Once `BEATAPI_API_KEY` is set in Vercel, visitors can generate Muse Video 2 ads immediately with a single prompt and zero setup.
